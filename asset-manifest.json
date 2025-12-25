@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/viralmediaapp/static/css/main.4f11357e.css",
+    "main.js": "/viralmediaapp/static/js/main.50886ccb.js",
+    "static/js/453.bdc77554.chunk.js": "/viralmediaapp/static/js/453.bdc77554.chunk.js",
+    "index.html": "/viralmediaapp/index.html",
+    "main.4f11357e.css.map": "/viralmediaapp/static/css/main.4f11357e.css.map",
+    "main.50886ccb.js.map": "/viralmediaapp/static/js/main.50886ccb.js.map",
+    "453.bdc77554.chunk.js.map": "/viralmediaapp/static/js/453.bdc77554.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4f11357e.css",
+    "static/js/main.50886ccb.js"
+  ]
+}
