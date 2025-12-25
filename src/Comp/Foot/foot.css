@@ -1,0 +1,7 @@
+.foot{
+    background-color: black;
+    color: rgb(241, 199, 93);
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}

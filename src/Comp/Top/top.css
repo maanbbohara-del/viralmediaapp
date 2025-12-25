@@ -1,0 +1,8 @@
+.top{
+    background-color: rgb(249, 215, 174);
+    font-size: 25px;
+    color: black;
+    padding: 20px 70px;
+    display: flex;
+    justify-content: space-between;
+}
